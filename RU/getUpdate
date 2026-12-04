@@ -1,5 +1,5 @@
 {
-    "apkUrl": "https://github.com/julay123/mobi.zona/releases/download/1079/FreeZona_3.0.79_RU_ultra_aligned.apk",
+    "apkUrl": "https://github.com/julay123/mobi.zona/releases/download/1080/FreeZona_3.0.80_RU_ultra_aligned.apk",
     "whatsNew": [
         {
             "appVersion": "3.0.70",
@@ -108,9 +108,21 @@
             ],
             "title": "Зона 3.0.79",
             "versionCode": 1079
+        },
+        {
+            "appVersion": "3.0.80",
+            "releaseDate": "2026-12-04",
+            "messages": [
+                {
+                    "text": "Исправлены ошибки",
+                    "title": null
+                }
+            ],
+            "title": "Зона 3.0.80",
+            "versionCode": 1080
         }
     ],
-    "versionCode": 1079,
+    "versionCode": 1080,
     "vastUrl": "https://raw.githubusercontent.com/julay123/mobi.zona/main/getVast",
     "noadVastUrl": "https://raw.githubusercontent.com/julay123/mobi.zona/main/getVast",
     "apiHost": "https://apir1.mzona.net"
