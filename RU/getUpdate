@@ -1,114 +1,6 @@
 {
-    "apkUrl": "https://github.com/julay123/mobi.zona/releases/download/1080/FreeZona_3.0.80_RU_ultra_aligned.apk",
+    "apkUrl": "https://github.com/julay123/mobi.zona/releases/download/1082/FreeZona_3.0.82_RU_ultra_aligned.apk",
     "whatsNew": [
-        {
-            "appVersion": "3.0.70",
-            "releaseDate": "2026-09-10",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.70",
-            "versionCode": 1070
-        },
-        {
-            "appVersion": "3.0.72",
-            "releaseDate": "2026-09-24",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.72",
-            "versionCode": 1072
-        },
-        {
-            "appVersion": "3.0.73",
-            "releaseDate": "2026-09-29",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.73",
-            "versionCode": 1073
-        },
-        {
-            "appVersion": "3.0.74",
-            "releaseDate": "2026-10-02",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.74",
-            "versionCode": 1074
-        },
-        {
-            "appVersion": "3.0.75",
-            "releaseDate": "2026-10-06",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.75",
-            "versionCode": 1075
-        },
-        {
-            "appVersion": "3.0.76",
-            "releaseDate": "2026-10-23",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.76",
-            "versionCode": 1076
-        },
-        {
-            "appVersion": "3.0.77",
-            "releaseDate": "2026-10-31",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.77",
-            "versionCode": 1077
-        },
-        {
-            "appVersion": "3.0.78",
-            "releaseDate": "2026-11-10",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.78",
-            "versionCode": 1078
-        },
-        {
-            "appVersion": "3.0.79",
-            "releaseDate": "2026-11-13",
-            "messages": [
-                {
-                    "text": "Исправлены ошибки",
-                    "title": null
-                }
-            ],
-            "title": "Зона 3.0.79",
-            "versionCode": 1079
-        },
         {
             "appVersion": "3.0.80",
             "releaseDate": "2026-12-04",
@@ -120,9 +12,21 @@
             ],
             "title": "Зона 3.0.80",
             "versionCode": 1080
+        },
+        {
+            "appVersion": "3.0.82",
+            "releaseDate": "2026-12-16",
+            "messages": [
+                {
+                    "text": "Исправлены ошибки",
+                    "title": null
+                }
+            ],
+            "title": "Зона 3.0.82",
+            "versionCode": 1082
         }
     ],
-    "versionCode": 1080,
+    "versionCode": 1082,
     "vastUrl": "https://raw.githubusercontent.com/julay123/mobi.zona/main/getVast",
     "noadVastUrl": "https://raw.githubusercontent.com/julay123/mobi.zona/main/getVast",
     "apiHost": "https://apir1.mzona.net"
